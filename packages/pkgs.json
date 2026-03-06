@@ -1,0 +1,17 @@
+[
+ {
+  "path": "/packages/peripherals/at24cxx", 
+  "ver": "latest", 
+  "name": "AT24CXX"
+ }, 
+ {
+  "path": "/packages/misc/samples/peripheral_samples", 
+  "ver": "latest", 
+  "name": "PERIPHERAL_SAMPLES"
+ }, 
+ {
+  "path": "/packages/misc/FlexibleButton", 
+  "ver": "v1.0.0", 
+  "name": "FLEXIBLE_BUTTON"
+ }
+]
